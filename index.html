@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Welcome,Hungry? Grab a snacks here!</h1>
+    <div class="orders">
+        <h2>Pls select your order!</h2>
+        <h3>ComboMeals in just 99 pesos in every meal</h3>
+        <input type="text" placeholder = "M1, M2, M3" id="txt_combos">
+        <button onclick="identify()">BUY</button>
+        <h2 id= "text1"></h2>
+        <h2 id="text2"></h2>
+        <h2 id="text3"></h2>
+    </div>
+  
+    <script>
+        function identify(){
+            let combos = document.getElementById("txt_combos").value;
+
+            switch(combos){
+                case "M1":
+                    alert("you order MEAL1");
+                    document.getElementById("text1").innerText = "COLA, BURGER, FRIES";
+                    document.getElementById("text1").style.color = "Red";
+
+
+                break;
+
+
+                case "M2":
+                    alert("you order MEAL2");
+                    document.getElementById("text2").innerText = "PASTA, CAKE, JUICE";
+                    document.getElementById("text2").style.color = "Blue";
+
+                break;
+
+
+                case "M3":
+                    alert("you order MEAL3");
+                    document.getElementById("text3").innerText = "CHICKEN, COFFE, PIE";
+                    document.getElementById("text3").style.color = "Yellow";
+                break;
+                
+                default:
+                    alert("Invalid selection")
+
+
+
+
+
+
+            }
+        }
+    </script>
+    <div class="footer">
+        <h2>Thankyou!Come Again *_-</h2>
+    </div>
+</body>
+</html>
